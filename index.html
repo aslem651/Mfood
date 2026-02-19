@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#4E4D50;
+  color:white;
+  font-family:Arial, sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+header{
+  min-height:250px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+  background:
+  linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('piz.jpg') center/cover no-repeat;
+}
+
+.text{
+  max-width:500px;
+}
+
+h4{
+  font-size:1.5rem;
+  margin-bottom:10px;
+  animation: slideDown 1.5s ease forwards;
+}
+
+.fontsize{
+  font-size:0.9rem;
+  line-height:1.6;
+}
+
+.button{
+  margin-top:10px;
+  padding:8px 15px;
+  background:orange;
+  border:none;
+  border-radius:8px;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+  animation: pulse 2s infinite;
+}
+
+header img{
+  width:150px;
+}
+
+/* ================= SECTION ================= */
+
+.section{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+  padding:20px;
+}
+
+.contact{
+  width:200px;
+  background:#ddd;
+  color:black;
+  text-align:center;
+  border-radius:15px;
+  padding:15px;
+  animation: pulse 3s infinite;
+}
+
+.icons{
+  width:50px;
+  margin-bottom:10px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+  flex-wrap:wrap;
+}
+
+.class-img{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5px;
+}
+
+.image{
+  width:80px;
+  border-radius:8px;
+}
+
+.foot{
+  max-width:500px;
+}
+
+.icon{
+  width:25px;
+  vertical-align:middle;
+}
+
+.desc{
+  font-size:0.9rem;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+.stats{
+  display:flex;
+  gap:30px;
+  margin:15px 0;
+}
+
+.stat{
+  border-left:3px solid orange;
+  padding-left:10px;
+}
+
+.stat h3{
+  color:orange;
+}
+
+.bold{
+  font-weight:bold;
+}
+
+.btn{
+  padding:8px 15px;
+  background:orange;
+  border:none;
+  border-radius:5px;
+  color:white;
+  cursor:pointer;
+  animation: pulse 2s infinite;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes slideDown{
+  from{ transform:translateY(-30px); opacity:0; }
+  to{ transform:translateY(0); opacity:1; }
+}
+
+@keyframes pulse{
+  0%{ transform:scale(0.95); }
+  50%{ transform:scale(1); }
+  100%{ transform:scale(0.95); }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+  header{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  header img{
+    margin-top:15px;
+  }
+
+  .footer{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .stats{
+    justify-content:center;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="text">
+    <h4>The Best Food Is With Us</h4>
+    <p class="fontsize">
+      Food is one of the most essential needs for human survival. 
+      It provides the energy and nutrients our bodies require to grow.
+    </p>
+    <button class="button">My Food</button>
+  </div>
+  <img src="image.png" alt="food">
+</header>
+
+<p style="text-align:center; font-weight:bold; margin-top:20px;">
+  Explain the most beautiful food
+</p>
+
+<section class="section">
+
+  <div class="contact">
+    <img class="icons" src="https://img.icons8.com/?size=100&id=12876&format=png&color=000000">
+    <p><b>The Best Food</b></p>
+    <p class="fontsize">Delicious meals with high quality ingredients.</p>
+  </div>
+
+  <div class="contact">
+    <img class="icons" src="https://img.icons8.com/?size=100&id=GMMI5or5Ziva&format=png&color=000000">
+    <p><b>Fast Delivery</b></p>
+    <p class="fontsize">We deliver your food quickly and safely.</p>
+  </div>
+
+  <div class="contact">
+    <img class="icons" src="https://img.icons8.com/?size=100&id=RCUfPOcdYeyt&format=png&color=000000">
+    <p><b>Professional Chefs</b></p>
+    <p class="fontsize">Our chefs are experienced and creative.</p>
+  </div>
+
+  <div class="contact">
+    <img class="icons" src="https://img.icons8.com/?size=100&id=SENAO5gAbChk&format=png&color=000000">
+    <p><b>Quality Service</b></p>
+    <p class="fontsize">Customer satisfaction is our priority.</p>
+  </div>
+
+</section>
+
+<footer class="footer">
+
+  <div class="class-img">
+    <img class="image" src="cheff.png" alt="">
+    <img class="image" src="cookingg.png" alt="">
+    <img class="image" src="cookingg.png" alt="">
+    <img class="image" src="cheff.png" alt="">
+  </div>
+
+  <div class="foot">
+    <h3>
+      Welcome to 
+      <img class="icon" src="https://img.icons8.com/?size=100&id=Wt5pHfizuyBV&format=png&color=FAB005">
+      Restaurant
+    </h3>
+
+    <p class="desc">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    </p>
+
+    <div class="stats">
+      <div class="stat">
+        <h3>50+</h3>
+        <p class="bold">Dishes</p>
+      </div>
+      <div class="stat">
+        <h3>15+</h3>
+        <p class="bold">Chefs</p>
+      </div>
+    </div>
+
+    <button class="btn">Start Now</button>
+  </div>
+
+</footer>
+
+</body>
+</html>
